@@ -8,8 +8,8 @@ public interface PatientService {
     Patient addPatient(Patient patient);
     List<Patient> displayAllPatients();
 	Patient updatePatient(Patient p);
-	
-	
-	
+	Patient displayPatientById(long id);
+	String deletePatientById(Long id);
+	List <Patient> displaypatientsByGender(String gender);
 	
 }
