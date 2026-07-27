@@ -69,4 +69,10 @@ public class PatientServiceImpl implements PatientService{
 		return repo.findByGender(gender);
 	}
 
+	@Override
+	public Long displayPatientCount() {
+		// TODO Auto-generated method stub
+		return repo.count();
+	}
+
 }

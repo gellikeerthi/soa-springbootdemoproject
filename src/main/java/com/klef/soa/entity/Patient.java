@@ -25,9 +25,9 @@ private String name;
 private String gender;
 @Column(name="pemail",length=100,nullable=false,unique=true)
 private String email;
-@Column(length=20,nullable=false)
-private String contact;
 @Column(length=20,nullable=false,unique=true)
+private String contact;
+@Column(length=20,nullable=false)
 private double age;
 @Column(name="pstatus",nullable=false)
 private boolean status;

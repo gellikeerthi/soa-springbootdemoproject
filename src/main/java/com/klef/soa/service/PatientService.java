@@ -11,5 +11,5 @@ public interface PatientService {
 	Patient displayPatientById(long id);
 	String deletePatientById(Long id);
 	List <Patient> displaypatientsByGender(String gender);
-	
+	Long displayPatientCount();
 }
